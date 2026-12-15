@@ -16,8 +16,8 @@ A plain port scan tells you *what's* open. SentinelScan tells you *whether that 
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/sentinelscan.git
-cd sentinelscan
+git clone https://github.com/Tarunmadhav/SentinelScan.git
+cd SentinelScan
 pip install -r requirements.txt
 ```
 
